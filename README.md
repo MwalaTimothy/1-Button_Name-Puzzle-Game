@@ -36,6 +36,7 @@ A simple text typing system for ESP32-C3 using a single button and an SSD1306 OL
 ### Using PlatformIO
 
 1. Clone this repository
+
 ```bash
 git clone https://github.com/MwalaTimothy/1-Button_Name-Puzzle-Game.git
 cd 1-Button_Name-Puzzle-Game
@@ -44,6 +45,7 @@ cd 1-Button_Name-Puzzle-Game
 2. Open in VS Code with PlatformIO extension installed
 
 3. Build and upload
+
 ```bash
 pio run --target upload
 ```
